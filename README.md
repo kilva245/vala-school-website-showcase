@@ -8,7 +8,7 @@ This project provides a unified digital experience through a public-facing schoo
 
 A visual presentation of the website and its educational portals.
 
-**Demo Video:** [Watch Project Presentation](ADD_VIDEO_OR_LINKEDIN_POST_URL)
+**Demo Video:** [Watch Project Presentation](https://lnkd.in/p/dwFguzyC)
 
 ## Main Features
 
@@ -55,15 +55,15 @@ My responsibilities included:
 
 ### Student Portal
 
-![Student Portal](assets/student-portal.png)
+![Student Portal](assets/studentPortal.png)
 
 ### Teacher Portal
 
-![Teacher Portal](assets/teacher-portal.png)
+![Teacher Portal](assets/teacherPortal.png)
 
 ### Mobile View
 
-![Mobile View](assets/mobile-view.png)
+![Mobile View](assets/mobile.png)
 
 ## Developer
 
